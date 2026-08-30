@@ -3,6 +3,7 @@
 \usepackage[T1]{fontenc}
 \usepackage[ngerman]{babel}
 \usepackage{geometry}
+\usepackage{graphicx}
 \usepackage{xcolor}
 \usepackage{fontawesome5}
 \usepackage{tikz}
@@ -19,7 +20,7 @@
 \pagestyle{empty}
 
 % Colors
-\definecolor{primary}{HTML}{8A1C14}   % Tasteful Austrian dark red
+\definecolor{primary}{HTML}{658276}   % Tasteful Austrian dark red
 \definecolor{darkgray}{HTML}{2D3748}  % Dark slate for body text
 \definecolor{graytext}{HTML}{4A5568}  % Medium gray for details
 \definecolor{lightgray}{HTML}{E2E8F0} % Divider lines
@@ -68,12 +69,14 @@
   % Profile Picture Silhouette
   \begin{center}
     \begin{tikzpicture}
-      \draw[lightgray, line width=1.5pt] (0,0) circle (1.35cm);
+      \draw[primary, line width=1.5pt] (0,0) circle (1.35cm);
       \begin{scope}
         \clip (0,0) circle (1.3cm);
-        \fill[primary!10] (-1.3,-1.3) rectangle (1.3,1.3);
-        \fill[primary!40] (0,-1.2) ellipse ({0.9cm} and {0.5cm});
-        \fill[primary!60] (0,0.1) circle (0.4cm);
+        \node at (0,0) {\includegraphics[width=3.35cm,height=3.35cm,keepaspectratio]{SaurerPassfoto.jpg}};
+
+        % \fill[primary!10] (-1.3,-1.3) rectangle (1.3,1.3);
+        % \fill[primary!40] (0,-1.2) ellipse ({0.9cm} and {0.5cm});
+        % \fill[primary!60] (0,0.1) circle (0.4cm);
       \end{scope}
     \end{tikzpicture}
   \end{center}
@@ -82,34 +85,33 @@
   \sidebarsection{Persönliche Daten}
   \noindent
   \textbf{Geburtsdatum:}\\
-  14. September 1995\\[0.12cm]
+  15. März 2004\\[0.12cm]
   \textbf{Geburtsort:}\\
-  Wien, Österreich\\[0.12cm]
+  Güssing, Österreich\\[0.12cm]
   \textbf{Staatsbürgerschaft:}\\
   Österreich\\[0.12cm]
-  \textbf{Familienstand:}\\
-  Ledig
+  
   
   \sidebarsection{Kontakt}
   \noindent
-  \makebox[0.5cm][l]{\color{primary}\faPhone} +43 664 123 45 67\\[0.12cm]
-  \makebox[0.5cm][l]{\color{primary}\faEnvelope} max.hofer@example.at\\[0.12cm]
-  \makebox[0.5cm][l]{\color{primary}\faHome} Landstraßer Hauptstr. 102\\
-  \makebox[0.5cm][l]{} 1030 Wien, Österreich\\[0.12cm]
-  \makebox[0.5cm][l]{\color{primary}\faGlobe} github.com/maxhofer
+  \makebox[0.5cm][l]{\color{primary}\faPhone} +43 677 625 291 51\\[0.12cm]
+  \makebox[0.5cm][l]{\color{primary}\faEnvelope} simon.saurer@icloud.com\\[0.12cm]
+  \makebox[0.5cm][l]{\color{primary}\faHome} Hinter den Gärten 11\\
+  \makebox[0.5cm][l]{} 7503 Jabing, Österreich\\[0.12cm]
+  \makebox[0.5cm][l]{\color{primary}\faGlobe} github.com/syyy04
   
   \sidebarsection{Sprachen}
   \noindent
   \textbf{Deutsch} (Muttersprache)\\[0.12cm]
-  \textbf{Englisch} (Fließend/C1)\\[0.12cm]
-  \textbf{Französisch} (Grundkenntnisse/A2)
+  \textbf{Englisch} (Fließend/B2)\\[0.12cm]
+  \textbf{Spanisch} (Grundkenntnisse/A2)
   
   \sidebarsection{IT-Kenntnisse}
   \noindent
   \textbf{Sprachen:}\\
   Python, SQL, JavaScript\\[0.12cm]
   \textbf{Tools \& Frameworks:}\\
-  Git, Docker, Django, React\\[0.12cm]
+  Git, Docker, React\\[0.12cm]
   \textbf{Bürosoftware:}\\
   MS Office Suite
   
@@ -120,8 +122,8 @@
 \hfill
 \begin{minipage}[t]{0.65\textwidth}
   % Header
-  {\Huge\bfseries\color{primary} Maximilian Hofer, M.Sc.} \\[0.1cm]
-  {\large\bfseries\color{graytext} Senior Software-Entwickler \& Data Analyst}
+  {\Huge\bfseries\color{primary} Simon Saurer, B.Sc.} \\[0.1cm]
+  {\large\bfseries\color{graytext} Data Analyst \& Engineer}
   
   \vspace{0.2cm}
   \hrule height 1.5pt
@@ -129,19 +131,19 @@
   
   \cvsection{Beruflicher Werdegang}
   
-  \cventry{03/2023 -- laufend}{Senior Software-Entwickler}{Synapse Technologies GmbH, Wien}{
+  \cventry{04/2026 -- 08/2026}{Wissenschaftlicher Mitarbeiter}{FH OÖ Forschung \& Entwicklung GmbH, Wels}{
     \begin{itemize}
-      \item Konzeption und agile Entwicklung von Webanwendungen mit React und Django
-      \item Technische Leitung eines 5-köpfigen Entwicklerteams
-      \item Optimierung von Datenbankabfragen mit einer Performance-Steigerung von 25\,\%
+      \item Mitarbeit an den Forschungsprojekten "AI Fotostudio" und "Multi Layer Fake Detect"
+      \item Entwicklung von Frontend-Prototypen für die Nutzung der Backend-Pipeline
+      \item Erstellung von Promotionalvideos für die Projekte
     \end{itemize}
   }
   
-  \cventry{09/2021 -- 02/2023}{Software-Entwickler}{Vertex IT Services GmbH, Wien}{
+  \cventry{07/2023 -- 08/2023, \linebreak 07/2024}{Praktikant}{Citypress GmbH, Wien}{
     \begin{itemize}
-      \item Entwicklung modularer Backend-APIs und Integration von Drittanbieter-Services
-      \item Automatisierung interner Datenverarbeitungsprozesse durch Python-Skripte
-      \item Erstellung automatisierter Test-Suites zur Steigerung der Release-Qualität
+      \item Betreuung der firmeneigenen Websites und Pflege der Datenbanken (Wix)
+      \item Überprüfung und Anpassung von Druckdateien für den Druckprozess
+      \item 
     \end{itemize}
   }
   
@@ -154,18 +156,26 @@
   }
   
   \cvsection{Schul- und Universitätsbildung}
-  
-  \cventry{10/2017 -- 08/2021}{Masterstudium Wirtschaftsinformatik}{Wirtschaftsuniversität Wien (WU)}{
+
+  \cventry{10/2026 -- laufend}{Masterstudium Data Science and Engineering}{FH Hagenberg}{
     \begin{itemize}
-      \item Schwerpunkt: Verteilte Systeme und moderne Softwarearchitektur
-      \item Masterarbeit: \textit{„Optimierung von Microservices in Cloud-Infrastrukturen“}
+      \item Schwerpunkt: Big Data, Machine Learning und Cloud Computing
+      
     \end{itemize}
   }
   
-  \cventry{09/2012 -- 06/2017}{Höhere Technische Lehranstalt (HTL)}{Wien West}{
+  \cventry{10/2023 -- 09/2026}{Bachelorstudium Medientechnik und -design}{FH Hagenberg}{
     \begin{itemize}
-      \item Ausbildungsschwerpunkt: Informationstechnologie
-      \item Abschluss: Reife- und Diplomprüfung (Matura) mit Auszeichnung
+      \item Schwerpunkt: Verteilte Systeme und moderne Softwarearchitektur
+      \item Bachelorarbeit: \textit{„Analyse der Produktionsästhetik von A. G. Cook am
+        Beispiel des Albums Brat von Charli xcx“}
+    \end{itemize}
+  }
+  
+  \cventry{09/2018 -- 06/2023}{Bundeshandelsakademie (BHAK)}{Oberwart}{
+    \begin{itemize}
+      \item Ausbildungsschwerpunkt: Mediamanagement
+      \item Abschluss: Reife- und Diplomprüfung (Matura)
     \end{itemize}
   }
   
@@ -179,11 +189,7 @@
     Nachweis von Kenntnissen im Entwurf skalierbarer und fehlertoleranter AWS-Systeme.
   }
   
-  \cvsection{Freiwilliges Engagement}
   
-  \cventry{Seit 2018}{Ehrenamtlicher Rettungssanitäter}{Rotes Kreuz Wien}{
-    Regelmäßige Dienste im Rettungs- und Krankentransportdienst an Wochenenden.
-  }
 \end{minipage}
 
 \end{document}
