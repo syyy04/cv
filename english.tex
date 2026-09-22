@@ -1,0 +1,189 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[ngerman]{babel}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{fontawesome5}
+\usepackage{tikz}
+\usetikzlibrary{positioning, calc, shapes.geometric, backgrounds, patterns}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{microtype}
+\usepackage[scaled]{helvet}
+\renewcommand\familydefault{\sfdefault}
+\usepackage[hidelinks]{hyperref}
+
+% Page geometry - tight margins for single-page layout
+\geometry{left=1.2cm, right=1.2cm, top=1.1cm, bottom=1.1cm}
+\pagestyle{empty}
+
+% Colors
+\definecolor{primary}{HTML}{658276}   % Tasteful Austrian dark red
+\definecolor{darkgray}{HTML}{2D3748}  % Dark slate for body text
+\definecolor{graytext}{HTML}{4A5568}  % Medium gray for details
+\definecolor{lightgray}{HTML}{E2E8F0} % Divider lines
+
+% Global text color
+\AtBeginDocument{\color{darkgray}}
+
+% Bullet points customization
+\setlist[itemize]{leftmargin=*, noitemsep, topsep=1pt, parsep=0pt, partopsep=0pt, label=\textcolor{primary}{\raisebox{0.2ex}{\tiny$\bullet$}}}
+
+% Custom section command for main column
+\newcommand{\cvsection}[1]{%
+  \vspace{0.25cm}%
+  {\large\bfseries\color{primary}#1}%
+  \vspace{0.1cm}%
+  \hrule height 1pt%
+  \vspace{0.15cm}%
+}
+
+% Custom section command for sidebar
+\newcommand{\sidebarsection}[1]{%
+  \vspace{0.3cm}%
+  {\normalsize\bfseries\color{primary}#1}%
+  \vspace{0.08cm}%
+  \hrule height 0.8pt%
+  \vspace{0.15cm}%
+}
+
+% Custom entry command
+\newcommand{\cventry}[4]{%
+  \noindent
+  \begin{minipage}[t]{2.3cm}
+    \raggedright\small\textbf{#1}
+  \end{minipage}%
+  \begin{minipage}[t]{\dimexpr\linewidth-2.3cm\relax}
+    \raggedright
+    \textbf{#2} \\
+    \textcolor{graytext}{\small\textit{#3}} \\[0.05cm]
+    {\small #4}
+  \end{minipage}\par\vspace{0.22cm}
+}
+
+\begin{document}
+
+\begin{minipage}[t]{0.30\textwidth}
+  % Profile Picture Silhouette
+  \begin{center}
+    \begin{tikzpicture}
+      \draw[primary, line width=1.5pt] (0,0) circle (1.35cm);
+      \begin{scope}
+        \clip (0,0) circle (1.3cm);
+        \node at (0,0) {\includegraphics[width=3.35cm,height=3.35cm,keepaspectratio]{SaurerPassfoto.jpg}};
+
+        % \fill[primary!10] (-1.3,-1.3) rectangle (1.3,1.3);
+        % \fill[primary!40] (0,-1.2) ellipse ({0.9cm} and {0.5cm});
+        % \fill[primary!60] (0,0.1) circle (0.4cm);
+      \end{scope}
+    \end{tikzpicture}
+  \end{center}
+  \vspace{0.1cm}
+  
+  \sidebarsection{Personal Information}
+  \noindent
+  \textbf{Date of Birth:}\\
+  March 15 2004\\[0.12cm]
+  \textbf{Place of Birth:}\\
+  Güssing, Austria\\[0.12cm]
+  \textbf{Nationality:}\\
+  Austrian\\[0.12cm]
+  
+  
+  \sidebarsection{Contact Information}
+  \noindent
+  \makebox[0.5cm][l]{\color{primary}\faPhone} +43 677 625 291 51\\[0.12cm]
+  \makebox[0.5cm][l]{\color{primary}\faEnvelope} simon.saurer@icloud.com\\[0.12cm]
+  \makebox[0.5cm][l]{\color{primary}\faHome} Hinter den Gärten 11\\
+  \makebox[0.5cm][l]{} 7503 Jabing, Austria\\[0.12cm]
+  \makebox[0.5cm][l]{\color{primary}\faGlobe} github.com/syyy04
+  
+  \sidebarsection{Languages}
+  \noindent
+  \textbf{German} (Native)\\[0.12cm]
+  \textbf{English} (Fluent/B2)\\[0.12cm]
+  \textbf{Spanish} (Basic/A2)
+  
+  \sidebarsection{Skills}
+  \noindent
+  \textbf{Programming Languages:}\\
+  Python, SQL, JavaScript\\[0.12cm]
+  \textbf{Tools \& Frameworks:}\\
+  Git, Docker, React\\[0.12cm]
+  \textbf{Office Software:}\\
+  MS Office Suite \\
+  Adobe Creative Suite (Photoshop, Illustrator, InDesign, Premiere Pro)
+  
+  \sidebarsection{Drivers license}
+  \noindent
+  Type B
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.65\textwidth}
+  % Header
+  {\Huge\bfseries\color{primary} Simon Saurer, B.Sc.} \\[0.1cm]
+  {\large\bfseries\color{graytext} Data Analyst \& Engineer}
+  
+  \vspace{0.2cm}
+  \hrule height 1.5pt
+  \vspace{0.3cm}
+  
+  \cvsection{Carreer Experience}
+  
+  \cventry{04/2026 -- 08/2026}{Research Assistant}{FH OÖ Forschung \& Entwicklung GmbH, Wels}{
+    \begin{itemize}
+      \item Participation in the research projects "AI Fotostudio" and "Multi Layer Fake Detect"
+      \item Development of frontend prototypes for the utilization of the backend pipeline
+      \item Creation of promotional videos for the projects
+    \end{itemize}
+  }
+  
+  \cventry{07/2023 -- 08/2023, \linebreak 07/2024}{Internship}{Citypress GmbH, Wien}{
+    \begin{itemize}
+      \item Review and adjustment of print files for the printing process
+      \item Maintenance of company websites and management of databases (Wix)
+      \item Adjustment of SEO settings and optimization of loading times
+    \end{itemize}
+  }
+  
+
+  
+  \cvsection{Education}
+
+  \cventry{10/2026 -- ongoing}{Master Course Data Science and Engineering}{FH Hagenberg}{
+    \begin{itemize}
+      \item Main focus: Big Data, Machine Learning and Cloud Computing
+      
+    \end{itemize}
+  }
+  
+  \cventry{10/2023 -- 09/2026}{Bachelor Course Media Technology and Design}{FH Hagenberg}{
+    \begin{itemize}
+      \item Main focus: Web Development, Game and Audio Production
+      \item Bachelor thesis: \textit{„Analyse der Produktionsästhetik von A. G. Cook am
+        Beispiel des Albums Brat von Charli xcx“}
+    \end{itemize}
+  }
+  
+  \cventry{09/2018 -- 06/2023}{Business Academy (BHAK)}{Oberwart}{
+    \begin{itemize}
+      \item Main focus: Media-Management
+      \item Abschluss: Reife- und Diplomprüfung (Matura)
+    \end{itemize}
+  }
+  
+  \cvsection{Certifications \& Further Education}
+  
+  \cventry{04/2022}{SAP Fundamentals Certificate (SAP-FI, SAP-MM, SAP-SD)}{TU Wien ACC / SAP Next-Gen}{
+    Qualifications in General Ledger, Accounts Payable and Accounts Receivable Accounting, Procurement 
+    and Sales Processes within the SAP environment (36 instructional units).
+  }
+  
+  
+  
+  
+\end{minipage}
+
+\end{document}
